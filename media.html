@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <video
+      height="300px"
+      controls
+      controlslist="nodownload"
+      loop
+      poster="./jollof.jpg"
+      preload="auto"
+    >
+      <source src="./video.mp4" type="video/mp4" />
+      <source src="./video.webm" type="video/webm" />
+      <source src="./video.ogg" type="video/ogg" />
+      File format is not supported by the browser
+    </video>
+
+    <!-- <audio src="./audio.mp3" controls></audio> -->
+    <audio controls>
+      <source src="./audio.mp3" type="audio/mp3" />
+      <source src="./audio.wav" type="audio/wav" />
+      <source src="./audio.ogg" type="audio/ogg" />
+      File format is not supported by the browser
+    </audio>
+    <br /><br />
+    <iframe
+      src="jollof.html"
+      frameborder="0"
+      height="600px"
+      width="500px"
+    ></iframe>
+
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/LUl-HJ8N7PI?si=2EE3kfYU-qWrb4GW"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  </body>
+</html>
